@@ -1,0 +1,957 @@
+Mono path[0] = 'C:/program files (x86)/steam/steamapps/common/Doki Doki Literature Club Plus/Doki Doki Literature Club Plus_Data/Managed'
+Mono config path = 'C:/program files (x86)/steam/steamapps/common/Doki Doki Literature Club Plus/MonoBleedingEdge/etc'
+Initialize engine version: 2019.4.20f1 (6dd1c08eedfa)
+[Subsystems] Discovering subsystems at path C:/program files (x86)/steam/steamapps/common/Doki Doki Literature Club Plus/Doki Doki Literature Club Plus_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: Intel(R) Iris(R) Xe Graphics (ID=0x46a8)
+    Vendor:   
+    VRAM:     10092 MB
+    Driver:   32.0.101.7076
+Begin MonoManager ReloadAssembly
+- Completed reload, in  8.572 seconds
+D3D11 device created for Microsoft Media Foundation video decoding.
+<RI> Initializing input.
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 1.326900 ms
+Creating controller based on device name: Keyboard and the assigned type: Keyboard 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unloading 6 Unused Serialized files (Serialized files now loaded: 0)
+UnloadTime: 5.056000 ms
+No default value has been set up for PreferenceType.Language. The default value will be 0 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Initializing Steam 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+English Cache Size in terms of Keys: 2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+
+Unloading 20 unused Assets to reduce memory usage. Loaded Objects now: 6863.
+Total: 15.837800 ms (FindLiveObjects: 0.285900 ms CreateObjectMapping: 0.145200 ms MarkObjects: 15.320200 ms  DeleteObjects: 0.085400 ms)
+
+Found 0 controllers. List of controllers:
+  
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Creating controller based on device name: Keyboard and the assigned type: Keyboard 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1573187045 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Dear Sayori
+Regular Name: all_poems_sayori 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2217467263 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Dear Natsuki
+Regular Name: all_poems_natsuki 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3862821335 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Dear Yuri
+Regular Name: all_poems_yuri 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1907430362 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Help me Sayori
+Regular Name: ask_sayori 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3976858556 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Doki Doki!!!
+Regular Name: poem_word_dokidoki 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2464557096 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Creative Streak
+Regular Name: speed_poetry 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3763869459 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori - Dear Sunshine
+Regular Name: dear_sunshine 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1876851544 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki - Amy Likes Spiders
+Regular Name: amy_likes_spiders 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1472681603 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki - Eagles Can Fly
+Regular Name: eagles_can_fly 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3786085010 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki - I'll Be Your Beach
+Regular Name: ill_be_your_beach 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1252321327 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki - Because You
+Regular Name: because_you 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3398092226 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri - Ghost Under The Light
+Regular Name: ghost_under_the_light 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1777919230 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri - The Raccoon
+Regular Name: the_raccoon 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 4105357384 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri - Beach
+Regular Name: beach 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 4233216783 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri - Ghost Under The Light pt.2
+Regular Name: ghost_under_the_light_2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 473058556 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri - Wheel
+Regular Name: wheel 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2877390064 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika - Hole in Wall
+Regular Name: hole_in_wall 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 637886743 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika - Save Me
+Regular Name: save_me 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2266515947 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika - The Lady who Knows Everything
+Regular Name: the_lady_who_knows_everything 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3538239837 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika - Hole in Wall pt. 2
+Regular Name: hole_in_wall_2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 4036719159 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika - Happy End
+Regular Name: happy_end 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2538759822 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori - Bottles
+Regular Name: bottles 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1148486650 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori Exclusive 1
+Regular Name: sayori_exclusive1 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1131709031 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori Exclusive 2
+Regular Name: sayori_exclusive2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2677684128 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri Exclusive 1
+Regular Name: yuri_exclusive1 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2728016985 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri Exclusive 2
+Regular Name: yuri_exclusive2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3050431590 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki Exclusive 1
+Regular Name: natsuki_exclusive1 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3033653971 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki Exclusive 2
+Regular Name: natsuki_exclusive2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2358853584 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri Weekend
+Regular Name: yuri_weekend 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1405475338 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki Weekend
+Regular Name: natsuki_weekend 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2017716126 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori Weekend
+Regular Name: sayori_weekend 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2319464795 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika Exclusive
+Regular Name: monika_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 51335718 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 2
+Regular Name: special2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 68113337 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 3
+Regular Name: special3 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 84890956 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 4
+Regular Name: special4 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1193642887 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 5b
+Regular Name: special5b 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 118446194 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 6
+Regular Name: special6 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 152001432 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 8
+Regular Name: special8 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 168779051 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 9
+Regular Name: special9 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3776704665 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 10
+Regular Name: special10 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3759927046 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Special Poem 11
+Regular Name: special11 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1477276793 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Bedroom
+Regular Name: bg_bedroom 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1953581285 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Kitchen
+Regular Name: bg_kitchen 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 396346760 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori's Bedroom
+Regular Name: bg_sbedroom 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 186587955 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Residential Area
+Regular Name: bg_residential 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 30180285 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: School Corridor
+Regular Name: bg_corridor 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3257361108 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Classroom
+Regular Name: bg_class1 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3307693965 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Clubroom
+Regular Name: bg_class2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 546343283 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Okay, Everyone!
+Regular Name: bgm_okayeveryone 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 195916642 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Play With Me
+Regular Name: bgm_playwithme 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1244291228 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Poem Panic!
+Regular Name: bgm_poempanic 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1367496327 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Daijoubu!
+Regular Name: bgm_daijoubu 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 19551865 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: My Feelings
+Regular Name: bgm_myfeelings 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 274139431 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: My Confession
+Regular Name: bgm_myconfession 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1610925366 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayo-nara
+Regular Name: bgm_sayonara 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 743927533 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Just Monika.
+Regular Name: bgm_justmonika 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3975593200 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: I Still Love You
+Regular Name: bgm_istillloveyou 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3720301187 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Your Reality
+Regular Name: bgm_yourreality 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3462751114 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Reached Act 2
+Regular Name: act_2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2364778287 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Game Complete
+Regular Name: game_complete 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2466194519 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Trust 2
+Regular Name: sm_part2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1470814123 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Understanding 2
+Regular Name: sy_part2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3339561550 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Respect 2
+Regular Name: nm_part2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2376008094 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Balance 2
+Regular Name: sn_part2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 234204065 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Reflection 2
+Regular Name: ym_part2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 4182315922 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Self-Love 2
+Regular Name: ny_part2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 4229850669 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Epilogue
+Regular Name: epilogue 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1002469327 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Final Message
+Regular Name: final_message 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3452813446 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori + Monika CG
+Regular Name: sm_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 26444170 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori + Yuri CG
+Regular Name: sy_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 802823911 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki + Monika CG
+Regular Name: nm_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2340810551 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori + Natsuki CG
+Regular Name: sn_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1630481492 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri + Monika CG
+Regular Name: ym_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 679442459 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki + Yuri CG
+Regular Name: ny_exclusive 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 435418268 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Poem Word - Horror
+Regular Name: poem_word_horror 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1252372352 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Poem Background
+Regular Name: bg_poem 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1759050863 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Closet
+Regular Name: bg_closet 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3290916346 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Morning Classroom BG
+Regular Name: bg_class3 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 648002630 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Musicroom BG
+Regular Name: bg_music 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1930339160 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Stairwell BG
+Regular Name: bg_stairwell 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 961996958 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 
+Regular Name: monika_quick_delete 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1685960407 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 
+Regular Name: walk_with_sayori 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2510205994 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 
+Regular Name: poem_word_kawaii 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2000861516 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 
+Regular Name: perfect_poem_sayori 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3070616504 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Epilogue CG
+Regular Name: epilogue_cg 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 582379314 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 
+Regular Name: weekend_ask_both 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 923206886 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: My Song, Your Note
+Regular Name: bgm_mysongyournote 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1884530388 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Peachy Pie
+Regular Name: bgm_peachypie 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1260464563 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Strawberry Peppermint
+Regular Name: bgm_strawberrypeppermint 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1951224588 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Lavender Mist
+Regular Name: bgm_lavendermist 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2828920242 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Just a Little Bit
+Regular Name: bgm_justalittlebit 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 4167376660 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Let's Teamwork!
+Regular Name: bgm_letsteamwork 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2787915491 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Dusk
+Regular Name: bgm_dusk 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1696651161 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Piece by Piece
+Regular Name: bgm_piecebypiece 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3495209586 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Hug Energy
+Regular Name: bgm_hugenergy 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3004861475 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Stories of Friendship and Literature
+Regular Name: bgm_sofal 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 3154030255 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: My Song, Your Note (Piano)
+Regular Name: bgm_mysongyournotepiano 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1385364492 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: All Special Poems
+Regular Name: special_all 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2341041918 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 
+Regular Name: poem_glitch 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1544806462 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Missing Sayori.chr
+Regular Name: sayori_load_fail 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2174652468 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Monika's Extra Poem
+Regular Name: ax_monika 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2924796164 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Natsuki's Extra Poem
+Regular Name: ax_natsuki 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2794730424 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Sayori's Extra Poem
+Regular Name: ax_sayori 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2897481066 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Yuri's Extra Poem
+Regular Name: ax_yuri 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1844138184 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Perfect! Monika
+Regular Name: perfect_poem_monika 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 443715169 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: 2-Stocked
+Regular Name: second_delete 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 1370445913 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Character Discrepancy
+Regular Name: email3_read 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2285054128 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: The Best Place in the World
+Regular Name: the_best_place_in_the_world 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 682969058 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Become the Flower
+Regular Name: become_the_flower 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Already Completed Unlock: (uint) 2711807279 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlock Info of Above Unlock:
+Display Name: Take My Hand
+Regular Name: take_my_hand 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlocked Side Story: 1 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlocked Side Story: 2 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlocked Side Story: 3 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlocked Side Story: 4 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlocked Side Story: 5 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Unlocked Side Story: 6 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+multiple coroutinemanager instances 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Method not implemented. See comments on method stub for details 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
+Setting up 6 worker threads for Enlighten.
+  Thread -> id: 192c -> priority: 1 
+  Thread -> id: 32f4 -> priority: 1 
+  Thread -> id: 69b8 -> priority: 1 
+  Thread -> id: 3344 -> priority: 1 
+  Thread -> id: 6e08 -> priority: 1 
+  Thread -> id: 68ec -> priority: 1 
+RWM Disabled Language Switch 
+(Filename: C:\buildslave\unity\build\Runtime/Export/Debug/Debug.bindings.h Line: 35)
+
